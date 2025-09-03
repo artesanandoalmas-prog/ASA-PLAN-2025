@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arte Sanando Almas - Talleres de Bienestar y Creatividad</title>
+    <meta name="description" content="Descubre un refugio creativo para tu alma. Talleres de arte y mindfulness enfocados en el bienestar emocional, la conexión social y la sanación a través de la creatividad.">
+    <meta name="keywords" content="arteterapia, bienestar emocional, talleres de arte, creatividad, sanación, mindfulness, comunidad,alma, workshops, Lima, Perú">
+    <meta name="author" content="Arte Sanando Almas">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#E1B37F">
+    
+    <meta property="og:title" content="Arte Sanando Almas - Más que un taller, es un permiso">
+    <meta property="og:description" content="El permiso para desconectar del ruido y conectar contigo. Para crear sin juicios y sanar en comunidad. En nuestro refugio, fusionamos arte y mindfulness para guiarte en un viaje de autodescubrimiento. Encuentra tu calma. Encuentra tu tribu..">
+    <meta property="og:image" content="imagenes/ASALOGO5.png">
+    <meta property="og:url" content="https://www.artesanandoalmas.com">
+    <meta property="og:type" content="website">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Arte Sanando Almas - Un Refugio Creativo para tu Alma">
+    <meta name="twitter:description" content="Talleres de arte y bienestar para la sanación emocional y la conexión social.">
+    <meta name="twitter:image" content="imagenes/twitter-image.jpg">
+    <link rel="canonical" href="https://www.artesanandoalmas.com">
+    
+    <link rel="icon" href="imagenes/faviconasa.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --color-lila: #C7C6E1;
+            --color-dorado: #E1B37F;
+            --color-fondo: #F5F5F3;
+            --color-texto: #4A4A4A;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        card-hover {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+      #hero-video-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            z-index: 0;
+        }
+        #hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translateX(-50%) translateY(-50%);
+            object-fit: cover;
+        }
+        .content-media {
+            max-height: 70vh;
+            width: auto;
+            max-width: 100%;
+            object-fit: cover;
+            border-radius: 0.75rem;
+        }
+        @media (max-width: 768px) {
+            section {
+                padding-top: 5rem;
+                padding-bottom: 5rem;
+            }
+        }
+        #playlist {
+            transition: all 0.3s ease-in-out;
+        }
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 100;
+            transition: all 0.3s ease-in-out;
+            animation: pulse 2s infinite;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            animation: none;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        /* Novedad: Estilos para el reproductor de música colapsable */
+        #music-player-controls {
+            transition: all 0.3s ease-in-out;
+            max-width: 500px;
+        }
+        #music-player.collapsed #music-player-controls {
+            max-width: 0;
+            opacity: 0;
+            overflow: hidden;
+            padding: 0;
+            margin: 0;
+        }
+    </style>
+</head>
+<body class="leading-normal tracking-normal">
+
+    <nav class="fixed top-0 left-0 right-0 z-30 bg-white bg-opacity-80 backdrop-blur-md shadow-md">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#inicio" class="flex items-center">
+                <img src="imagenes/ASALOGO5.png" alt="Logo Arte Sanando Almas" class="h-10 w-auto" width="150" height="40">
+            </a>
+           <div class="hidden md:flex space-x-8">
+                <a href="#experiencia" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">La Experiencia</a>
+                <a href="#testimonios" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Testimonios</a>
+                <a href="pn.html" class="text-[--color-dorado] transition duration-300 font-semibold">PN</a> 
+                <a href="eventos.html" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Eventos</a> 
+                <a href="recursos.html" class="text-[--color-dorado] transition duration-300 font-semibold">Recursos</a> 
+                <a href="#nosotras" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Quiénes Somos</a>
+                <a href="#contacto" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Contacto</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-700 focus:outline-none" aria-label="Abrir menú de navegación">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-4">
+            <a href="#experiencia" class="block py-2 text-gray-700 hover:text-[--color-dorado]">La Experiencia</a>
+            <a href="#testimonios" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Testimonios</a>
+            <a href="#nosotras" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Quiénes Somos</a>
+            <a href="pn.html" class="block py-2 text-gray-700 hover:text-[--color-dorado] font-semibold">PN</a> 
+            <a href="eventos.html" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Eventos</a>
+            <a href="recursos.html" class="block py-2 text-gray-700 hover:text-[--color-dorado] font-semibold">Recursos</a> 
+            <a href="index.html#contacto" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Contacto</a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative h-screen flex items-center justify-center text-center text-white">
+        <div id="hero-video-container">
+            <video id="hero-video" autoplay loop muted playsinline>
+                <source src="videos/head.mp4" type="video/mp4">Tu navegador no soporta videos HTML5.
+            </video>
+        </div>
+        <div class="absolute top-0 left-0 right-0 bottom-0 bg-black opacity-50 z-10"></div>
+        <div class="relative z-20 p-5 flex flex-col items-center">
+            <img src="imagenes/ASALOGO5.png" alt="Logo Arte Sanando Almas en sección principal" class="mb-8 w-32 md:w-48" width="192" height="192">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight">Más que un taller, es un refugio para tu Alma</h1>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto">El permiso para desconectar del ruido y conectar contigo. Para crear sin juicios y sanar en comunidad. En nuestro refugio, fusionamos arte y mindfulness para guiarte en un viaje de autodescubrimiento. Encuentra tu calma. Encuentra tu tribu...</p>
+            <a href="#experiencia" class="mt-8 bg-[--color-dorado] hover:bg-opacity-90 text-white font-bold py-3 px-8 rounded-full transition duration-300 ease-in-out transform hover:scale-105">Descubre la Experiencia</a>
+        </div>
+    </section>
+
+    <section id="experiencia" class="py-20 md:py-32">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-[--color-texto]">La Experiencia de Sanar Creando</h2>
+                <p class="text-lg text-gray-600 mt-4 max-w-2xl mx-auto">Esto no es solo una clase de arte. Es un espacio de reseteo para quienes viven a mil por hora. Un refugio en donde, a través del arte y el mindfulness, transformamos el estrés en trazos y la ansiedad en color..</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+                <div class="w-full md:w-1/2">
+                    <img src="imagenes/comunidad en accion.jpg" alt="Personas en un taller de arte, sonriendo y pintando juntas" class="content-media w-full shadow-2xl" loading="lazy" width="600" height="400">
+                </div>
+                <div class="w-full md:w-1/2 text-left">
+                    <h3 class="text-3xl font-bold mb-4 text-[--color-lila]">Un Reseteo Emocional y Social</h3>
+                    <p class="mb-4 text-gray-600">El bienestar emocional no se busca, se cultiva. En Arte Sanando Almas, hemos diseñado una metodología donde la expresión creativa es la semilla y la conexión social es el agua que la hace florecer.Por eso, cada momento contigo no es solo una parte del taller; es un paso deliberado en tu viaje hacia la calma y el reencuentro persona</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start"><span class="text-xl text-[--color-dorado] mr-3">✓</span><span><strong class="font-semibold">Libertad Creativa: Redescubre el placer de crear.:</strong> Aquí dejas fuera al perfeccionista y al crítico interno. No hay resultados "buenos" o "malos", solo un proceso liberado.</span></li>
+                        <li class="flex items-start"><span class="text-xl text-[--color-dorado] mr-3">✓</span><span><strong class="font-semibold">Guía Experta y Consciente: Herramientas para tu calma:</strong> No estarás sola. Nuestra metodología única fusiona el arte con técnicas de mindfulness para darte herramientas prácticas que puedas llevar contigo.</span></li>
+                        <li class="flex items-start"><span class="text-xl text-[--color-dorado] mr-3">✓</span><span><strong class="font-semibold">Conexión Genuina: Encuentra tu tribu:</strong> Creamos un círculo de confianza, no una simple clase. Un espacio íntimo donde conocerás a otras almas que vibran en tu misma sintonía.</span></li>
+                        <li class="flex items-start"><span class="text-xl text-[--color-dorado] mr-3">✓</span><span><strong class="font-semibold">Calidad en Cada Detalle: Una experiencia que te cuida:</strong> Cada elemento de tu experiencia está meticulosamente seleccionado para garantizar que te sientas cuidada, cómoda e inspirada de principio a fin..</span></li>
+		 </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="py-20 md:py-32 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-[--color-texto] mb-4">Ecos de un Alma en Calma</h2>
+            <p class="text-lg text-gray-600 mb-12 max-w-2xl mx-auto">Más que testimonios, estos son fragmentos del viaje de reencuentro que vivimos en cada taller. La prueba de que el arte, en comunidad, tiene el poder de sanar. Inspírate con sus experiencias</p>
+            <div class="max-w-4xl mx-auto bg-gray-100 p-2 md:p-4 rounded-xl shadow-lg">
+                <video controls class="content-media w-full" loading="lazy">
+                    <source src="videos/testimonio.mp4" type="video/mp4"> Tu navegador no soporta videos HTML5.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios-escritos" class="py-20 md:py-32">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                 <h2 class="text-4xl font-bold text-[--color-texto]">Corazones Renovados</h2>
+                 <p class="text-lg text-gray-600 mt-4 max-w-2xl mx-auto">Estas no son solo palabras. Son la evidencia real de una transformación. La voz auténtica de quienes se dieron el permiso de pausar y encontraron en el arte un camino de vuelta a sí mismas.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <p class="text-gray-600 italic mb-4">"Llegué a Arte Sanando Almas con la curiosidad de una profesional y el agotamiento de una limeña más. Lo que encontré superó todo. No es solo pintar; es la metodología de Nancy y Carolina, esa fusión de guía empática con mindfulness que te permite una desconexión real y profunda. Salgo de cada taller no solo relajada, sino con herramientas que aplico en mi día a día. Más que un taller, para mí se ha convertido en una inversión estratégica en mi propia salud mental."</p>
+                    <p class="font-bold text-right text-[--color-dorado]">- C.Carpio- 34 años </p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <p class="text-gray-600 italic mb-4">"Siempre me gustó dibujar, pero me daban roche las clases de arte, muy serias, ¿no? Llegué a ASA porque me invitaron y me animé. ¡Qué buena decisión! Aquí nadie te juzga si tu dibujo parece de Don Gato o de Picasso. Al contrario, la idea es soltar la mano y reírte. He conocido gente increíble, mi propia 'pandilla' creativa con la que siempre nos quedamos conversando después del taller. Es el mejor plan para resetear la semana, crear algo chévere y conectar de verdad. ¡100% recomendado"</p>
+                    <p class="font-bold text-right text-[--color-dorado]">- Alex M- 29 años</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <p class="text-gray-600 italic mb-4">"La primera vez que vine, me senté frente al lienzo en blanco y sentí pánico. Tenía un nudo en el pecho, la cabeza a mil... no sabía ni por dónde empezar. Caro se acercó y me dijo con una calma increíble: 'No pienses, solo siente. ¿Qué color tiene esa emoción?'. Y sin darme cuenta, empecé a dibujar un simple corazón. Mientras lo pintaba, sentí cómo ese nudo se deshacía. Fue un antes y un después. En Arte Sanando Almas aprendí que no se trata de hacer una obra de arte perfecta, se trata de darle un espacio a tu alma para que pueda hablar y sanar. Cada sesión es volver a casa"</p>
+                    <p class="font-bold text-right text-[--color-dorado]">- Bianca C- 27 años</p>
+
+                
+            </div>
+        </div>
+    </section>
+
+ 
+    <section id="filosofia" class="py-20 md:py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-[--color-texto]">Nuestros Pilares</h2>
+                <p class="text-lg text-gray-600 mt-4 max-w-2xl mx-auto">Nuestras acciones y decisiones se rigen por principios fundamentales que garantizan una experiencia transformadora.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center">
+                    <div class="mb-4 inline-block p-5 bg-[--color-lila] bg-opacity-20 rounded-full"> <i class="fas fa-brain text-4xl text-[--color-lila]"></i> </div>
+                    <h3 class="text-2xl font-bold mb-2">Creatividad Intuitiva</h3>
+                    <p class="text-gray-600">Valoramos el proceso, no la perfección. Fomentamos la libre expresión para que disfrutes del acto de crear.</p>
+                </div>
+                <div class="text-center">
+                    <div class="mb-4 inline-block p-5 bg-[--color-dorado] bg-opacity-20 rounded-full"> <i class="fas fa-shield-heart text-4xl text-[--color-dorado]"></i> </div>
+                    <h3 class="text-2xl font-bold mb-2">Espacio Seguro y Empatía</h3>
+                    <p class="text-gray-600">Creamos un refugio donde cada emoción es válida. Escuchamos sin juicio para que te sientas visto y comprendido.</p>
+                </div>
+                <div class="text-center">
+                    <div class="mb-4 inline-block p-5 bg-[--color-lila] bg-opacity-20 rounded-full"> <i class="fas fa-users text-4xl text-[--color-lila]"></i> </div>
+                    <h3 class="text-2xl font-bold mb-2">Comunidad Genuina y con Propósito</h3>
+                    <p class="text-gray-600">Creemos en una comunidad que sana hacia adentro y construye hacia afuera. Por eso, a través de alianzas con causa y la colaboración con emprendedores locales, tu participación apoya directamente al bienestar de nuestro entorno. Juntos, no solo creamos lazos, dejamos una huella positiva.</p>
+                </div>
+      
+        </div>
+    </section>
+    <section id="nosotras" class="py-20 md:py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-[--color-texto]">Nuestra Historia</h2>
+                <p class="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">Arte Sanando Almas nació de la necesidad de sanar. Somos Nancy y Carolina. La vida nos unió en un momento de vulnerabilidad, lidiando con el burnout y batallas personales. Encontramos un refugio inesperado en el arte; descubrimos que al crear sin juicios ni expectativas, podíamos procesar emociones, liberar el estrés y reconectar con nuestra calma interior.  Aquello que nos salvó a nosotras, decidimos compartirlo. Profesionalizamos nuestro propio método de sanación para ofrecerte el mismo espacio seguro y la prueba de que, sin importar tu historia, la creatividad es un puente directo hacia el bienestar. </p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-12 mb-20">
+                <div class="text-center flex flex-col items-center">
+                    <img src="https://placehold.co/200x200/C7C6E1/FFFFFF?text=Nancy" alt="Nancy Ugarte" class="w-48 h-48 rounded-full object-cover shadow-lg mb-4">
+                    <h3 class="text-2xl font-bold">Nancy Ugarte</h3>
+                    <p class="text-gray-600 max-w-xs">Directora de Operaciones y Experiencia, con 20 años de experiencia crisis humanitarias, con formación en artes plásticas, arte terapia y primeros auxilios psicologicos.</p>
+                </div>
+                <div class="text-center flex flex-col items-center">
+                    <img src="https://placehold.co/200x200/E1B37F/FFFFFF?text=Carolina" alt="Carolina Portilla" class="w-48 h-48 rounded-full object-cover shadow-lg mb-4">
+                    <h3 class="text-2xl font-bold">Carolina Portilla</h3>
+                    <p class="text-gray-600 max-w-xs">Directora de Marketing y Marca, con una visión estratégica para comunicar nuestra misión.</p>
+                </div>
+            </div></section>
+
+      <section id="contacto" class="py-20 md:py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-[--color-texto]">Hablemos, de Alma a Alma</h2>
+                <p class="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">Nuestro refugio digital está en redes sociales, un espacio donde compartimos el viaje creativo cada día. Y si tu corazón tiene algo que preguntar o tu mente una idea que compartir, esta es tu puerta abierta. Escríbenos, te leemos con atención.</p>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-16 items-start">
+                <div class="w-full lg:w-1/3 text-center">
+                    <h3 class="text-2xl font-bold mb-6">Conecta con el refugio</h3>
+                    <div class="flex justify-center items-start gap-8 flex-wrap">
+                        <div class="flex flex-col items-center">
+                            <a href="https://www.instagram.com/artesanandoalmas" target="_blank" rel="noopener noreferrer" class="text-5xl text-gray-700 hover:text-[--color-dorado] transition-transform duration-300 hover:scale-110"> <i class="fab fa-instagram"></i> </a>
+                            <p class="mt-2 font-semibold">@artesanandoalmas</p>
+                            <img src="imagenes/instagram.jpeg" alt="Código QR para el Instagram" class="w-32 h-32 mt-2 rounded-lg" loading="lazy" width="128" height="128">
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <a href="https://www.tiktok.com/@arte.sanando.alma" target="_blank" rel="noopener noreferrer" class="text-5xl text-gray-700 hover:text-[--color-dorado] transition-transform duration-300 hover:scale-110"> <i class="fab fa-tiktok"></i> </a>
+                            <p class="mt-2 font-semibold">@arte.sanando.alma</p>
+                            <img src="imagenes/tiktok.jpeg" alt="Código QR para el TikTok" class="w-32 h-32 mt-2 rounded-lg" loading="lazy" width="128" height="128">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-2/3">
+                    <h3 class="text-2xl font-bold mb-6 text-center">Te leemos con atención</h3>
+                    <div class="w-full lg:w-2/3 flex justify-center">
+                    <div class="relative mx-auto bg-black border-black border-[8px] rounded-[2.5rem] h-[580px] w-full max-w-xs shadow-xl">
+                        <div class="w-full h-full rounded-[2rem] overflow-hidden bg-white">
+                            <iframe class="w-full h-full" src="https://forms.gle/1MhhFVaXLQQjF6Lq9" frameborder="0" marginheight="0" marginwidth="0">Cargando…</iframe>
+                        </div>
+                         <div class="absolute top-4 left-1/2 -translate-x-1/2 w-28 h-4 bg-black rounded-full z-10"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Arte Sanando Almas. Todos los derechos reservados.</p>
+            <p class="text-sm text-gray-400 mt-1">Diseñado con amor en Lima, Perú por Arte Sanando Almas.</p>
+        </div>
+<!-- CONTADOR DE VISITAS -->
+<div class="mt-4">
+    <a href="https://www.hitwebcounter.com" target="_blank">
+        <img src="https://hitwebcounter.com/counter/counter.php?page=10186987&style=0006&nbdigits=5&type=page&initCount=0" title="Counter Widget" Alt="Visit counter" border="0" />
+    </a>
+</div>
+    </footer>
+
+    <a href="https://wa.me/51959322732?text=Hola!%20Quisiera%20más%20información%20sobre%20los%20talleres." class="whatsapp-float flex items-center justify-center" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div id="music-player" class="fixed bottom-4 left-4 z-40 flex items-center">
+        <audio id="audio-source" preload="metadata"></audio>
+        
+        <div id="music-player-controls" class="flex items-center gap-4 bg-white/80 backdrop-blur-md p-3 rounded-l-lg shadow-lg">
+            <div class="relative">
+                <div id="playlist" class="absolute bottom-full left-0 mb-2 w-64 bg-white/80 backdrop-blur-md rounded-lg shadow-lg p-2 hidden">
+                    <ul id="playlist-ul" class="space-y-1"></ul>
+                </div>
+                <div class="flex-grow text-sm text-[--color-texto]">
+                    <span id="track-name" class="font-bold">Música no seleccionada</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 text-[--color-texto]">
+                <button id="prev-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Canción anterior"><i class="fas fa-backward"></i></button>
+                <button id="play-pause-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Reproducir o pausar"><i id="play-pause-icon" class="fas fa-play"></i></button>
+                <button id="next-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Siguiente canción"><i class="fas fa-forward"></i></button>
+                <button id="playlist-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Mostrar lista de canciones"><i class="fas fa-music"></i></button>
+            </div>
+        </div>
+
+        <button id="collapse-player-btn" class="bg-[--color-dorado] text-white p-3 shadow-lg rounded-r-lg h-[62px]">
+            <i id="collapse-icon" class="fas fa-chevron-left"></i>
+        </button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Script para el menú móvil ---
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // --- Novedad: Script para el reproductor colapsable ---
+            const musicPlayer = document.getElementById('music-player');
+            const collapsePlayerBtn = document.getElementById('collapse-player-btn');
+            const collapseIcon = document.getElementById('collapse-icon');
+            collapsePlayerBtn.addEventListener('click', () => {
+                musicPlayer.classList.toggle('collapsed');
+                if (musicPlayer.classList.contains('collapsed')) {
+                    collapseIcon.classList.remove('fa-chevron-left');
+                    collapseIcon.classList.add('fa-chevron-right');
+                } else {
+                    collapseIcon.classList.remove('fa-chevron-right');
+                    collapseIcon.classList.add('fa-chevron-left');
+                }
+            });
+
+            // --- CÓDIGO DEL REPRODUCTOR (sin cambios funcionales) ---
+            const songs = [
+                { name: "Buddha Kid - Sea Level", src: "audio/Buddha Kid - Sea Level.mp3" },
+                { name: "DaniHaDani - Inner Dream", src: "audio/DaniHaDani - Inner Dream.mp3" },
+                { name: "Master Minded - Breath Deep", src: "audio/Master Minded - Breath Deep.mp3" }
+            ];
+            let currentTrackIndex = 0;
+            let isPlaying = false;
+            const audio = document.getElementById('audio-source');
+            const trackNameEl = document.getElementById('track-name');
+            const playPauseBtn = document.getElementById('play-pause-btn');
+            const playPauseIcon = document.getElementById('play-pause-icon');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const playlistBtn = document.getElementById('playlist-btn');
+            const playlistEl = document.getElementById('playlist');
+            const playlistUl = document.getElementById('playlist-ul');
+
+            function loadTrack(index) {
+                currentTrackIndex = index;
+                trackNameEl.textContent = songs[index].name;
+                audio.src = songs[index].src;
+                audio.load();
+                updatePlaylistUI();
+            }
+            function playTrack() {
+                isPlaying = true;
+                audio.play();
+                playPauseIcon.classList.remove('fa-play');
+                playPauseIcon.classList.add('fa-pause');
+            }
+            function pauseTrack() {
+                isPlaying = false;
+                audio.pause();
+                playPauseIcon.classList.remove('fa-pause');
+                playPauseIcon.classList.add('fa-play');
+            }
+            function togglePlayPause() {
+                if (isPlaying) {
+                    pauseTrack();
+                } else {
+                    playTrack();
+                }
+            }
+            function prevTrack() {
+                currentTrackIndex = (currentTrackIndex - 1 + songs.length) % songs.length;
+                loadTrack(currentTrackIndex);
+                playTrack();
+            }
+            function nextTrack() {
+                currentTrackIndex = (currentTrackIndex + 1) % songs.length;
+                loadTrack(currentTrackIndex);
+                playTrack();
+            }
+            function togglePlaylist() {
+                playlistEl.classList.toggle('hidden');
+            }
+            function updatePlaylistUI() {
+                playlistUl.innerHTML = '';
+                songs.forEach((song, index) => {
+                    const li = document.createElement('li');
+                    li.className = `p-2 rounded-md cursor-pointer hover:bg-gray-200/50 text-sm ${index === currentTrackIndex ? 'font-bold text-[--color-dorado]' : 'text-gray-700'}`;
+                    li.textContent = song.name;
+                    li.addEventListener('click', () => {
+                        loadTrack(index);
+                        playTrack();
+                        playlistEl.classList.add('hidden');
+                    });
+                    playlistUl.appendChild(li);
+                });
+            }
+            playPauseBtn.addEventListener('click', togglePlayPause);
+            prevBtn.addEventListener('click', prevTrack);
+            nextBtn.addEventListener('click', nextTrack);
+            playlistBtn.addEventListener('click', togglePlaylist);
+            audio.addEventListener('ended', nextTrack);
+            loadTrack(0);
+        });
+    </script>
+</body>
+</html>

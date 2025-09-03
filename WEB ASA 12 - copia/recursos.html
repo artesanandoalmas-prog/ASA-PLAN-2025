@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recursos - Arte Sanando Almas</title>
+    <meta name="description" content="Explora recursos gratuitos, artículos inspiradores e historias para nutrir tu alma y potenciar tu viaje creativo y de bienestar.">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://www.artesanandoalmas.com/recursos">
+    <link rel="icon" href="imagenes/faviconasa.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --color-lila: #C7C6E1;
+            --color-dorado: #E1B37F;
+            --color-fondo: #F5F5F3;
+            --color-texto: #4A4A4A;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        .card-hover {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        /* Estilos del reproductor y whatsapp-float se heredan del index si los mueves a un CSS externo */
+        /* Por ahora, los duplicamos para asegurar funcionalidad */
+        .whatsapp-float{position:fixed;width:60px;height:60px;bottom:40px;right:40px;background-color:#25d366;color:#FFF;border-radius:50px;text-align:center;font-size:30px;box-shadow:2px 2px 10px rgba(0,0,0,0.2);z-index:100;transition:all 0.3s ease-in-out;animation:pulse 2s infinite}.whatsapp-float:hover{transform:scale(1.1);animation:none}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.7)}70%{box-shadow:0 0 0 15px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}#music-player-controls{transition:all 0.3s ease-in-out;max-width:500px}#music-player.collapsed #music-player-controls{max-width:0;opacity:0;overflow:hidden;padding:0;margin:0}
+    </style>
+</head>
+<body class="leading-normal tracking-normal">
+
+    <nav class="fixed top-0 left-0 right-0 z-30 bg-white bg-opacity-80 backdrop-blur-md shadow-md">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html#inicio" class="flex items-center">
+                <img src="imagenes/logo.png" alt="Logo Arte Sanando Almas" class="h-10 w-auto">
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html#experiencia" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">La Experiencia</a>
+                <a href="index.html#testimonios" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Testimonios</a>
+                <a href="eventos.html" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Eventos</a>
+                <a href="recursos.html" class="text-[--color-dorado] transition duration-300 font-semibold">Recursos</a> 
+                <a href="index.html#nosotras" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Quiénes Somos</a>
+                <a href="index.html#contacto" class="text-gray-700 hover:text-[--color-dorado] transition duration-300">Contacto</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-700 focus:outline-none" aria-label="Abrir menú de navegación">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+       <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-4">
+            <a href="index.html#experiencia" class="block py-2 text-gray-700 hover:text-[--color-dorado]">La Experiencia</a>
+            <a href="index.html#testimonios" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Testimonios</a>
+            <a href="index.html#nosotras" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Quiénes Somos</a>
+            <a href="eventos.html" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Eventos</a>
+            <a href="recursos.html" class="block py-2 text-gray-700 hover:text-[--color-dorado] font-semibold">Recursos</a> 
+            <a href="index.html#contacto" class="block py-2 text-gray-700 hover:text-[--color-dorado]">Contacto</a>
+      
+        </div>
+    </nav>
+
+    <main>
+        <section id="header-recursos" class="pt-32 pb-16 md:pt-40 md:pb-24 text-center bg-white">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-5xl font-bold text-[--color-texto]">Un Espacio para Nutrir tu Creatividad</h1>
+                <p class="text-lg md:text-xl text-gray-600 mt-4 max-w-3xl mx-auto">Hemos preparado con mucho cariño esta colección de herramientas, lecturas e historias para acompañarte en tu viaje de sanación y autodescubrimiento.</p>
+            </div>
+        </section>
+
+        <section id="descargables" class="py-20 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-[--color-texto]">Recursos Gratuitos para tu Alma</h2>
+                    <p class="text-lg text-gray-600 mt-3">Herramientas prácticas para integrar el arte y el mindfulness en tu día a día.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center card-hover flex flex-col">
+                        <div class="mb-4 text-5xl text-[--color-dorado]"><i class="fas fa-file-pdf"></i></div>
+                        <h3 class="text-2xl font-bold mb-3">Guía de Arteterapia</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Un PDF con 3 ejercicios sencillos para conectar con tus emociones a través del dibujo y el color.</p>
+                        <a href="pdfs/guia-arteterapia.pdf" download class="mt-auto bg-[--color-dorado] hover:bg-opacity-90 text-white font-bold py-2 px-6 rounded-full transition duration-300">Descargar Ahora</a>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center card-hover flex flex-col">
+                        <div class="mb-4 text-5xl text-[--color-dorado]"><i class="fas fa-headphones-alt"></i></div>
+                        <h3 class="text-2xl font-bold mb-3">Meditación Guiada</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Un audio de 10 minutos para encontrar la calma y despertar tu creatividad antes de empezar a crear.</p>
+                        <a href="audio/meditacion-creatividad.mp3" download class="mt-auto bg-[--color-dorado] hover:bg-opacity-90 text-white font-bold py-2 px-6 rounded-full transition duration-300">Descargar Audio</a>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center card-hover flex flex-col">
+                        <div class="mb-4 text-5xl text-[--color-dorado]"><i class="fas fa-lightbulb"></i></div>
+                        <h3 class="text-2xl font-bold mb-3">30 Días de Ideas</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Un calendario con 30 disparadores creativos para que nunca te falte inspiración para empezar a pintar o dibujar.</p>
+                        <a href="pdfs/calendario-ideas.pdf" download class="mt-auto bg-[--color-dorado] hover:bg-opacity-90 text-white font-bold py-2 px-6 rounded-full transition duration-300">Descargar Calendario</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="py-20 md:py-24 bg-white">
+    <div class="container mx-auto px-6 text-center">
+         <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-[--color-texto]">Nuestra Bitácora del Alma</h2>
+            <p class="text-lg text-gray-600 mt-4 mb-8">Un espacio para compartir reflexiones, técnicas artísticas, consejos de mindfulness y las historias que surgen en nuestros talleres. Un lugar para leer, aprender y sentirte parte de nuestra comunidad.</p>
+            <a href="blog.html" class="bg-[--color-lila] hover:bg-opacity-80 text-white font-bold py-3 px-8 rounded-full transition duration-300 text-lg">Explorar el Blog AQUI</a>
+         </div>
+    </div>
+</section>
+
+
+
+    </main>
+    
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Arte Sanando Almas. Todos los derechos reservados.</p>
+            <p class="text-sm text-gray-400 mt-1">Diseñado con amor en Lima, Perú.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/51959322732?text=Hola!%20Quisiera%20más%20información%20sobre%20los%20talleres." class="whatsapp-float flex items-center justify-center" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div id="music-player" class="fixed bottom-4 left-4 z-40 flex items-center">
+        </div>
+    
+    <script>
+        // Script para el menú móvil
+        document.getElementById('mobile-menu-button').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        // Aquí iría el resto del JavaScript para el reproductor de música si es necesario
+    </script>
+<div id="music-player" class="fixed bottom-4 left-4 z-40 flex items-center">
+        <audio id="audio-source" preload="metadata"></audio>
+        
+        <div id="music-player-controls" class="flex items-center gap-4 bg-white/80 backdrop-blur-md p-3 rounded-l-lg shadow-lg">
+            <div class="relative">
+                <div id="playlist" class="absolute bottom-full left-0 mb-2 w-64 bg-white/80 backdrop-blur-md rounded-lg shadow-lg p-2 hidden">
+                    <ul id="playlist-ul" class="space-y-1"></ul>
+                </div>
+                <div class="flex-grow text-sm text-[--color-texto]">
+                    <span id="track-name" class="font-bold">Música no seleccionada</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 text-[--color-texto]">
+                <button id="prev-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Canción anterior"><i class="fas fa-backward"></i></button>
+                <button id="play-pause-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Reproducir o pausar"><i id="play-pause-icon" class="fas fa-play"></i></button>
+                <button id="next-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Siguiente canción"><i class="fas fa-forward"></i></button>
+                <button id="playlist-btn" class="w-8 h-8 flex items-center justify-center hover:text-[--color-dorado] transition-colors" aria-label="Mostrar lista de canciones"><i class="fas fa-music"></i></button>
+            </div>
+        </div>
+
+        <button id="collapse-player-btn" class="bg-[--color-dorado] text-white p-3 shadow-lg rounded-r-lg h-[62px]">
+            <i id="collapse-icon" class="fas fa-chevron-left"></i>
+        </button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Script para el menú móvil ---
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // --- Novedad: Script para el reproductor colapsable ---
+            const musicPlayer = document.getElementById('music-player');
+            const collapsePlayerBtn = document.getElementById('collapse-player-btn');
+            const collapseIcon = document.getElementById('collapse-icon');
+            collapsePlayerBtn.addEventListener('click', () => {
+                musicPlayer.classList.toggle('collapsed');
+                if (musicPlayer.classList.contains('collapsed')) {
+                    collapseIcon.classList.remove('fa-chevron-left');
+                    collapseIcon.classList.add('fa-chevron-right');
+                } else {
+                    collapseIcon.classList.remove('fa-chevron-right');
+                    collapseIcon.classList.add('fa-chevron-left');
+                }
+            });
+
+            // --- CÓDIGO DEL REPRODUCTOR (sin cambios funcionales) ---
+            const songs = [
+                { name: "Buddha Kid - Sea Level", src: "audio/Buddha Kid - Sea Level.mp3" },
+                { name: "DaniHaDani - Inner Dream", src: "audio/DaniHaDani - Inner Dream.mp3" },
+                { name: "Master Minded - Breath Deep", src: "audio/Master Minded - Breath Deep.mp3" }
+            ];
+            let currentTrackIndex = 0;
+            let isPlaying = false;
+            const audio = document.getElementById('audio-source');
+            const trackNameEl = document.getElementById('track-name');
+            const playPauseBtn = document.getElementById('play-pause-btn');
+            const playPauseIcon = document.getElementById('play-pause-icon');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const playlistBtn = document.getElementById('playlist-btn');
+            const playlistEl = document.getElementById('playlist');
+            const playlistUl = document.getElementById('playlist-ul');
+
+            function loadTrack(index) {
+                currentTrackIndex = index;
+                trackNameEl.textContent = songs[index].name;
+                audio.src = songs[index].src;
+                audio.load();
+                updatePlaylistUI();
+            }
+            function playTrack() {
+                isPlaying = true;
+                audio.play();
+                playPauseIcon.classList.remove('fa-play');
+                playPauseIcon.classList.add('fa-pause');
+            }
+            function pauseTrack() {
+                isPlaying = false;
+                audio.pause();
+                playPauseIcon.classList.remove('fa-pause');
+                playPauseIcon.classList.add('fa-play');
+            }
+            function togglePlayPause() {
+                if (isPlaying) {
+                    pauseTrack();
+                } else {
+                    playTrack();
+                }
+            }
+            function prevTrack() {
+                currentTrackIndex = (currentTrackIndex - 1 + songs.length) % songs.length;
+                loadTrack(currentTrackIndex);
+                playTrack();
+            }
+            function nextTrack() {
+                currentTrackIndex = (currentTrackIndex + 1) % songs.length;
+                loadTrack(currentTrackIndex);
+                playTrack();
+            }
+            function togglePlaylist() {
+                playlistEl.classList.toggle('hidden');
+            }
+            function updatePlaylistUI() {
+                playlistUl.innerHTML = '';
+                songs.forEach((song, index) => {
+                    const li = document.createElement('li');
+                    li.className = `p-2 rounded-md cursor-pointer hover:bg-gray-200/50 text-sm ${index === currentTrackIndex ? 'font-bold text-[--color-dorado]' : 'text-gray-700'}`;
+                    li.textContent = song.name;
+                    li.addEventListener('click', () => {
+                        loadTrack(index);
+                        playTrack();
+                        playlistEl.classList.add('hidden');
+                    });
+                    playlistUl.appendChild(li);
+                });
+            }
+            playPauseBtn.addEventListener('click', togglePlayPause);
+            prevBtn.addEventListener('click', prevTrack);
+            nextBtn.addEventListener('click', nextTrack);
+            playlistBtn.addEventListener('click', togglePlaylist);
+            audio.addEventListener('ended', nextTrack);
+            loadTrack(0);
+        });
+    </script>
+</body>
+</html>
